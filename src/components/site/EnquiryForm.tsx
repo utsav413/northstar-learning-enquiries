@@ -118,8 +118,8 @@ export function EnquiryForm() {
         </span>
         <h3 className="mt-7 text-3xl">Thank you, {sentTo}.</h3>
         <p className="mt-4 max-w-md leading-relaxed text-muted-foreground">
-          Your enquiry looks good. A counsellor would normally contact you within one working day
-          to arrange your free session.
+          Your enquiry looks good. A counsellor would normally contact you within one working day to
+          arrange your free session.
         </p>
         <p className="mt-4 max-w-md rounded-md bg-secondary px-4 py-3 text-sm text-foreground">
           This is a portfolio demo, so your details were not sent or stored anywhere.

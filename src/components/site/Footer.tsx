@@ -11,8 +11,7 @@ const SOCIALS = [
   { label: "YouTube", icon: Youtube },
 ];
 
-const linkClass =
-  "text-sm text-primary-foreground/70 transition-colors hover:text-gold";
+const linkClass = "text-sm text-primary-foreground/70 transition-colors hover:text-gold";
 
 export function Footer() {
   return (

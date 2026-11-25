@@ -27,10 +27,7 @@ export function Destinations() {
           {DESTINATIONS.map((destination, index) => {
             const featured = index === 0;
             return (
-              <li
-                key={destination.name}
-                className={cn(featured && "sm:col-span-2 lg:row-span-2")}
-              >
+              <li key={destination.name} className={cn(featured && "sm:col-span-2 lg:row-span-2")}>
                 <Reveal delay={index * 70} className="h-full">
                   <a
                     href="#contact"

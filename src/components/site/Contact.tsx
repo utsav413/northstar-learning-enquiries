@@ -7,7 +7,15 @@ import { EnquiryForm } from "./EnquiryForm";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
-function Detail({ icon, label, children }: { icon: ReactNode; label: string; children: ReactNode }) {
+function Detail({
+  icon,
+  label,
+  children,
+}: {
+  icon: ReactNode;
+  label: string;
+  children: ReactNode;
+}) {
   return (
     <div className="flex gap-4">
       <span className="flex size-11 shrink-0 items-center justify-center rounded-md border bg-surface text-royal [&_svg]:size-5">
@@ -69,8 +77,14 @@ export function Contact() {
               aria-label="Map placeholder showing the centre’s location"
               className="map-grid relative mt-8 h-56 overflow-hidden rounded-lg border"
             >
-              <span aria-hidden className="absolute left-0 top-[58%] h-3 w-full -rotate-6 bg-surface" />
-              <span aria-hidden className="absolute left-[34%] top-0 h-full w-3 rotate-12 bg-surface" />
+              <span
+                aria-hidden
+                className="absolute left-0 top-[58%] h-3 w-full -rotate-6 bg-surface"
+              />
+              <span
+                aria-hidden
+                className="absolute left-[34%] top-0 h-full w-3 rotate-12 bg-surface"
+              />
               <span className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-full flex-col items-center">
                 <span className="rounded-md bg-navy px-3 py-1.5 text-xs font-semibold text-primary-foreground shadow-card">
                   NORTHSTAR EDUCATION

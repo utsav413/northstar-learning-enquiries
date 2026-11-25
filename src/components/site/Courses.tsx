@@ -35,9 +35,7 @@ export function Courses() {
                     <span className="flex size-12 items-center justify-center rounded-md bg-navy text-gold">
                       <course.icon className="size-5" strokeWidth={1.6} />
                     </span>
-                    <span className="font-display text-sm text-muted-foreground">
-                      0{index + 1}
-                    </span>
+                    <span className="font-display text-sm text-muted-foreground">0{index + 1}</span>
                   </div>
                   <h3 className="mt-7 text-2xl">{course.title}</h3>
                   <p className="mt-2 text-sm font-semibold text-royal">{course.summary}</p>

@@ -11,7 +11,10 @@ export function Stories() {
     <section id="success" className="border-y bg-surface py-20 lg:py-28">
       <div className="container-site">
         <Reveal>
-          <SectionHeading eyebrow="Student Success" title="Stories that begin with one conversation.">
+          <SectionHeading
+            eyebrow="Student Success"
+            title="Stories that begin with one conversation."
+          >
             A glimpse of the journeys we hope to make possible.
           </SectionHeading>
         </Reveal>

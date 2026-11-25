@@ -9,7 +9,10 @@ export function About() {
     <section id="about" className="bg-background py-20 lg:py-28">
       <div className="container-site grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
         <Reveal className="relative lg:col-span-5">
-          <div aria-hidden className="absolute -left-4 -top-4 h-28 w-28 border-l-2 border-t-2 border-gold" />
+          <div
+            aria-hidden
+            className="absolute -left-4 -top-4 h-28 w-28 border-l-2 border-t-2 border-gold"
+          />
           <img
             src={aboutCounselling}
             alt="A counsellor talking a student through university brochures at her desk"
@@ -32,9 +35,9 @@ export function About() {
         <div className="lg:col-span-7">
           <Reveal>
             <SectionHeading eyebrow="About Us" title="Guiding Ambition. Creating Opportunities.">
-              NORTHSTAR EDUCATION is a student-focused education and overseas counselling centre.
-              We prepare students for English proficiency tests and guide them, step by step, from
-              the first conversation about studying abroad to the day they receive their offer.
+              NORTHSTAR EDUCATION is a student-focused education and overseas counselling centre. We
+              prepare students for English proficiency tests and guide them, step by step, from the
+              first conversation about studying abroad to the day they receive their offer.
             </SectionHeading>
           </Reveal>
 
