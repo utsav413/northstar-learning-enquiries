@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The site is one long page at `/` with in-page section anchors; add a section as a component in `src/components/site/` and mount it in `src/routes/index.tsx`. Why: the brief asks for nav links and buttons that scroll to sections.
+- All copy, figures, contact details and option lists live in `src/lib/site-data.ts` and `src/lib/enquiry.ts`; components never hardcode them. Why: the content is sample content meant to be swapped in one place.
+- The enquiry form is front-end only; validation lives in `validateEnquiry` (tested in `src/test/enquiry.test.ts`) and nothing is sent. Why: the brief forbids pretending to submit to a backend.
+- Colours, fonts, shadows and custom utilities (`container-site`, `eyebrow`, `reveal`) are defined in `src/styles.css`; button looks are variants in `src/components/ui/button.tsx`. Why: keeps the brand consistent and avoids ad hoc colour classes.
